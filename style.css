@@ -1,36 +1,45 @@
 body {
-    background-color: white;
-    font-family: Source Sans Pro;
-    text-align: center;
-    padding-top: 50px;
-    margin: 0;
-    padding: 0;
+  background-color: white;
+  font-family: Source Sans Pro;
+  text-align: center;
+  padding-top: 50px;
+  margin: 0;
+  padding: 0;
 }
 
 h1 {
-    color: #7d4698;
-    font-size: 32px;
+  color: #7d4698;
+  font-size: 32px;
 }
 
 h2 {
-    color: #7d4698;
-    font-size: 20px;
+  color: #7d4698;
+  font-size: 20px;
 }
 
 p {
-    margin-bottom: top;
-    font-size: 16px;
-    color: #484848;
+  margin-bottom: top;
+  font-size: 16px;
+  color: #484848;
 }
 
 iframe {
-    border: 3px solid #68b030;
-    border-radius: 5px;
+  border: 3px solid #68b030;
+  border-radius: 5px;
 }
 
 .tab-widget {
-    background-color: #7d4698;
-    height: 80px;
-    width :100%;
-    top: 0;
+  background-color: #7d4698;
+  height: 80px;
+  width: 100%;
+  top: 0;
+}
+
+summary {
+  list-style: none;
+  color: #59316b;
+}
+
+summary::-webkit-details-marker {
+  display: none;
 }
