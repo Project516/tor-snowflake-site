@@ -18,7 +18,7 @@ h2 {
 }
 
 p {
-  margin-bottom: top;
+  margin-bottom: 1em;
   font-size: 16px;
   color: #484848;
 }
@@ -32,7 +32,9 @@ iframe {
   background-color: #7d4698;
   height: 80px;
   width: 100%;
+  position: fixed;
   top: 0;
+  left: 0;
 }
 
 summary {
